@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brimming Wells</title>
+<meta name="description" content="Brimming Wells: inner healing, prayer, health and wellness coaching with Beth. Private online ministry rooms and confidential sessions.">
+<meta property="og:title" content="Brimming Wells">
+<meta property="og:description" content="Healing the past, restoring your future. Inner healing, prayer, health and wellness coaching.">
+<meta name="theme-color" content="#3a2a21">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE elegant and calm, in the Thari Nurses family: warm, modern, unhurried
+   IDEA a well drawn in fine gold line, quietly brimming over
+   PICTURE gold line-art well with water spilling into soft ripples, centred under the title
+   COLOUR cream ground, espresso ink and bands, antique gold accent, a whisper of sage for water
+   TYPE Cormorant Garamond (italic emphasis) + DM Sans
+   LAYOUT centred hero, then alternating cream and espresso bands; single column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#faf6ef,#1c1511);--ink:light-dark(#3a2a21,#f1e9de);--soft:light-dark(#76665a,#bfb2a4);--gold:light-dark(#a87b2f,#d8ad62);--sand:light-dark(#f1e7d8,#271e18);--card:light-dark(#fffdf9,#251c16);--line:light-dark(#e6dac7,#3a2e25);--esp:#3a2a21;--sage:#8fa89c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold)}
+h2{font-size:clamp(36px,4.4vw,52px)}
+h3{font-size:26px}
+p{margin:0 0 1em}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(64px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--gold);margin:0 0 16px}
+.tag::before,.tag::after{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;border-radius:999px;font:500 15.5px "DM Sans",sans-serif;text-decoration:none;border:1px solid var(--gold);cursor:pointer;transition:background .25s,color .25s;background:var(--gold);color:#fffaf2}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.line:hover{border-color:var(--gold);color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 25px "Cormorant Garamond",Georgia,serif}
+.brand svg{width:30px;height:30px;flex:none;color:var(--gold)}
+.links{display:flex;gap:4px 28px;flex-wrap:wrap;align-items:center;font-size:15px}
+.links a{text-decoration:none;padding:10px 0}
+.links a:not(.btn):hover{color:var(--gold)}
+.links .btn{min-height:42px;padding:0 20px}
+.menu{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;place-items:center}
+.menu svg{width:22px;height:22px}
+.menu .x{display:none}
+.nav.open .menu .x{display:block}
+.nav.open .menu .bars{display:none}
+@media(max-width:1020px){.links{gap:4px 20px;font-size:14.5px}}
+@media(max-width:900px){
+.menu{display:grid}
+.links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 0 14px}
+.nav.open .links{display:flex}
+.links a:not(.btn){padding:14px 4px;border-top:1px solid var(--line);font-size:16px}
+.links .btn{margin-top:12px;min-height:50px}
+}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M16 3c4 6 7 9 7 14a7 7 0 0 1-14 0c0-5 3-8 7-14z"/><path d="M16 11v9M12.5 14.5h7"/><path d="M3 28c4-2 8 2 13 0s9 2 13 0"/></svg>
+      Brimming Wells
+    </a>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links">
+      <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="links" id="links">
+      <a href="#top">Home</a>
+      <a href="#room">Ministry room</a>
+      <a href="#healing">Inner healing</a>
+      <a href="#health">Health</a>
+      <a href="#word">Word for today</a>
+      <a href="#about">About</a>
+      <a href="#journey">How it works</a>
+      <a class="btn" href="#book">Book a session ↗</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{text-align:center;padding-bottom:0;background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 60%)}
+.hero h1{font-size:clamp(46px,6.6vw,84px);max-width:13ch;margin:0 auto}
+.hero h1 em{display:block}
+.hero .lead{font-size:18px;color:var(--soft);max-width:36em;margin:22px auto 26px}
+.pill{display:inline-flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 20px;font-size:14px;margin-bottom:24px}
+.pill b{font:600 20px "Cormorant Garamond",serif;color:var(--gold)}
+.pill i{width:1px;height:18px;background:var(--line)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.well{display:block;width:min(100%,920px);height:auto;margin:40px auto 0;color:var(--gold)}
+.drip{animation:drip 3s linear infinite}
+@keyframes drip{to{stroke-dashoffset:-40}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <p class="tag">Heal · Grow · Walk in freedom</p>
+    <h1>Healing the past, <em>restoring your future</em></h1>
+    <p class="lead">Through inner healing, prayer and life coaching, we help you break old cycles, find freedom and step into the life God has for you.</p>
+    <div class="pill"><span><b>28</b> years in ministry</span><i></i><span><b>35+</b> years in healthcare</span></div>
+    <div class="cta"><a class="btn" href="#book">Book a confidential session ↗</a><a class="btn line" href="#healing">Explore inner healing</a></div>
+    <svg class="well" viewBox="0 0 920 300" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="A stone well drawn in fine gold line, water brimming over into ripples">
+      <g stroke-width="1" opacity=".5"><path d="M40 270 C200 250 330 262 460 262 S720 250 880 270"/><path d="M120 288 C260 276 360 282 460 282 S660 276 800 288"/></g>
+      <g stroke="var(--sage)" stroke-width="1.5"><ellipse cx="460" cy="262" rx="250" ry="22"/><ellipse cx="460" cy="262" rx="190" ry="15" opacity=".7"/><ellipse cx="460" cy="262" rx="130" ry="9" opacity=".5"/></g>
+      <g stroke-width="1.6">
+        <path d="M370 150 V246 Q460 268 550 246 V150"/>
+        <ellipse cx="460" cy="150" rx="90" ry="18"/>
+        <path d="M370 182 Q460 200 550 182 M370 214 Q460 232 550 214"/>
+        <path d="M410 168 V196 M500 168 V196 M440 200 V228 M480 200 V228 M395 230 V250 M525 230 V250"/>
+        <path d="M388 146 V60 M532 146 V60"/>
+        <path d="M352 66 L460 14 L568 66 Z"/>
+        <path d="M388 82 H532"/>
+        <path d="M466 82 V118"/>
+        <path d="M452 118 h28 l-4 20 h-20 z"/>
+        <path d="M460 30 v14 M453 37 h14"/>
+      </g>
+      <g stroke="var(--sage)" stroke-width="2.2">
+        <path d="M372 160 C350 190 340 220 316 254"/>
+        <path d="M548 160 C570 190 580 220 604 254"/>
+        <path class="drip" d="M380 162 C362 190 354 222 334 256" stroke-dasharray="6 10" stroke-width="1.4"/>
+        <path class="drip" d="M540 162 C558 190 566 222 586 256" stroke-dasharray="6 10" stroke-width="1.4"/>
+      </g>
+      <g stroke-width="1.2" opacity=".7"><path d="M150 230 c10-30 20-40 30-50 M180 180 c-14 4-22 12-26 22 M175 200 c12 0 20-6 24-14"/><path d="M770 230 c-10-30-20-40-30-50 M740 180 c14 4 22 12 26 22 M745 200 c-12 0-20-6-24-14"/></g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.welcome{background:var(--esp);color:#f1e9de;text-align:center}
+.welcome h2{color:#fbf5ec;max-width:24ch;margin:0 auto}
+.welcome h2 em{color:#d8ad62}
+.areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;padding:44px 0 0;margin:44px 0 0;border-top:1px solid rgba(241,233,222,.16)}
+.areas a{display:grid;justify-items:center;gap:12px;text-decoration:none;font-size:15px;padding:10px;border-radius:14px;color:#e9dfd2}
+.areas a:hover{color:#d8ad62}
+.areas svg{width:46px;height:46px;color:#d8ad62}
+@media(max-width:720px){.areas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:420px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band welcome" aria-label="Our heart">
+  <div class="wrap">
+    <p class="tag" style="color:#d8ad62">Our heart</p>
+    <h2>Healing the past, breaking chains, restoring lives, and <em>renewing the spirit.</em></h2>
+    <ul class="areas" id="areas"></ul>
+  </div>
+</section>
+
+<style>
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.desk{display:block;width:100%;height:auto;border-radius:24px}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0;list-style:none;padding:0}
+.feat li{display:flex;gap:12px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;font-weight:500}
+.feat svg{width:26px;height:26px;flex:none;color:var(--gold)}
+.quote{font:italic 500 23px/1.4 "Cormorant Garamond",Georgia,serif;border-left:1px solid var(--gold);padding-left:18px;margin:0 0 24px}
+.quote cite{display:block;font:500 13.5px "DM Sans",sans-serif;font-style:normal;color:var(--soft);margin-top:8px}
+@media(max-width:880px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="room">
+  <div class="wrap rgrid">
+    <svg class="desk" viewBox="0 0 600 470" role="img" aria-label="A softly lit desk by a window with a journal reading Heal Grow Become, a cup, a candle, a plant, books and a note saying Better days ahead">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe3d0"/><stop offset="1" stop-color="#e4d4bb"/></linearGradient>
+        <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f6e2b8"/></linearGradient>
+        <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6446"/><stop offset="1" stop-color="#5e4230"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe2a0" stop-opacity=".6"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
+        <ellipse id="leaf" cx="0" cy="-26" rx="14" ry="27"/>
+      </defs>
+      <rect width="600" height="470" fill="url(#wall)"/>
+      <rect x="300" y="30" width="250" height="230" rx="4" fill="url(#win)"/>
+      <path d="M425 30 V260 M300 145 H550" stroke="#fffaf2" stroke-width="10"/>
+      <rect x="294" y="24" width="262" height="242" rx="6" fill="none" stroke="#fffaf2" stroke-width="12"/>
+      <g fill="#a9bfb2" opacity=".6"><circle cx="350" cy="232" r="32"/><circle cx="518" cy="216" r="42"/><circle cx="468" cy="246" r="26"/></g>
+      <g transform="translate(74 64) rotate(-3)"><rect width="128" height="104" fill="#fffaf0" stroke="#e1d2b8"/><rect x="54" y="-8" width="20" height="16" fill="#c9a35a" opacity=".7"/><g font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="600" font-size="24" fill="#3a2a21" text-anchor="middle"><text x="64" y="46">Better</text><text x="64" y="76">days ahead</text></g></g>
+      <g transform="translate(214 82) rotate(4)"><rect width="72" height="88" fill="#fff"/><rect x="6" y="6" width="60" height="54" fill="#c8d6cd"/><path d="M6 60 L28 38 L45 52 L56 43 L66 54 V60 Z" fill="#8fa89c"/><circle cx="52" cy="20" r="6" fill="#f3d9a4"/></g>
+      <rect x="0" y="300" width="600" height="170" fill="url(#wood)"/>
+      <rect x="0" y="300" width="600" height="6" fill="#a37b58"/>
+      <circle cx="520" cy="300" r="120" fill="url(#glow)"/>
+      <g transform="translate(115 300)"><g id="leaves"></g><path d="M-38 0 h76 l-10 64 h-56 z" fill="#f2ead9"/><path d="M-38 0 h76 v7 h-76z" fill="#e2d6c0"/></g>
+      <g transform="translate(400 250)"><rect width="150" height="26" rx="3" fill="#3a2a21"/><rect x="8" y="26" width="160" height="26" rx="3" fill="#6f8a7c"/><rect x="-4" y="52" width="156" height="26" rx="3" fill="#4a362a"/><g font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="17" fill="#e7c98a" text-anchor="middle"><text x="75" y="19">HEALING</text><text x="88" y="45">PURPOSE</text><text x="74" y="71">SELF DISCOVERY</text></g></g>
+      <g transform="translate(518 206)"><rect x="-12" y="20" width="24" height="44" rx="3" fill="#fbf4e6"/><path d="M0 -2 C8 8 6 16 0 20 C-6 16 -8 8 0 -2Z" fill="#f2b64a"/><path d="M0 8 C3 12 2 16 0 18 C-2 16 -3 12 0 8Z" fill="#fff4cc"/></g>
+      <g transform="translate(205 340)"><ellipse cx="34" cy="62" rx="44" ry="8" fill="#3a2a21" opacity=".35"/><rect width="68" height="62" rx="10" fill="#efe6d6"/><rect width="68" height="14" rx="6" fill="#fbf6ec"/><path d="M68 16 c24 0 24 32 0 32" stroke="#efe6d6" stroke-width="9" fill="none"/><path d="M22 -8 c-6 -10 6 -14 0 -26 M44 -8 c-6 -10 6 -14 0 -26" stroke="#fff" stroke-width="2.5" fill="none" opacity=".6" stroke-linecap="round"/></g>
+      <g transform="translate(300 350)"><path d="M0 70 L40 0 H250 L210 70 Z" fill="#3a2a21"/><path d="M0 70 H210 V80 H0 Z" fill="#2a1e17"/><path d="M14 64 L48 6 H240" stroke="#c9a35a" stroke-width="1.2" fill="none" opacity=".7"/><g font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="20" fill="#e7c98a" text-anchor="middle"><text x="128" y="26">HEAL</text><text x="120" y="46">GROW</text><text x="112" y="66">BECOME</text></g><path d="M226 30 L282 74" stroke="#1a1410" stroke-width="7" stroke-linecap="round"/><path d="M226 30 L240 41" stroke="#c9a35a" stroke-width="7" stroke-linecap="round"/></g>
+    </svg>
+    <div>
+      <p class="tag">Private online ministry rooms</p>
+      <h2>Online trauma ministry. <em>You’re not alone.</em></h2>
+      <p style="margin-top:18px;color:var(--soft)">Welcome to our private online ministry rooms, where your privacy is our priority. Feel free to share. Trauma can become an open door to the enemy, so let’s unpack it together, bring it to God, and close that door for good.</p>
+      <ul class="feat">
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="7" width="24" height="15" rx="2"/><path d="M2 26h28"/></svg>Online sessions</li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4 L11 16 L8 27 M16 4 L21 16 L24 27 M11 16 L16 20 L21 16"/></svg>Personal prayer</li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M16 27s-11-7-11-15a6 6 0 0 1 11-3 6 6 0 0 1 11 3c0 8-11 15-11 15z"/></svg>Faith-centred support</li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M16 28V12M16 18c-6 0-9-4-9-9 6 0 9 4 9 9zM16 14c5 0 8-3 8-8-5 0-8 3-8 8z"/></svg>Encouragement and guidance</li>
+      </ul>
+      <p class="quote">“He has sent me to bind up the broken-hearted, to proclaim liberty to the captives and release to those who are bound.”<cite>Isaiah 61:1 (WEB)</cite></p>
+      <a class="btn" href="#book">Book a confidential session ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.healing{background:var(--sand)}
+.center{text-align:center;max-width:640px;margin:0 auto 48px}
+.center p{color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.hc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 26px}
+.hc svg{width:40px;height:40px;color:var(--gold);margin-bottom:16px}
+.hc h3{margin-bottom:8px}
+.hc>p{color:var(--soft);font-size:15.5px;margin:0}
+.hc details{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.hc summary{cursor:pointer;font-weight:500;color:var(--gold);list-style:none;min-height:32px;display:flex;align-items:center;gap:6px}
+.hc summary::-webkit-details-marker{display:none}
+.hc summary::after{content:"↓";transition:transform .2s}
+.hc details[open] summary::after{transform:rotate(180deg)}
+.hc details p{font-size:15.5px;margin:10px 0}
+.hc .v{font:italic 500 20px/1.4 "Cormorant Garamond",Georgia,serif}
+.hc .v cite{display:block;font:500 13px "DM Sans",sans-serif;font-style:normal;color:var(--soft);margin-top:4px}
+.hc .go{font-size:15px;font-weight:500;color:var(--gold);text-decoration:none}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band healing" id="healing">
+  <div class="wrap">
+    <div class="center">
+      <p class="tag">Inner healing</p>
+      <h2>Healing that reaches <em>every part of life</em></h2>
+      <p style="margin-top:16px">Inner healing runs through everything we do. Whatever you are carrying, we begin by inviting God into it and gently finding the root.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
+.qs{list-style:none;padding:0;margin:26px 0}
+.qs li{font:italic 500 clamp(24px,2.5vw,30px)/1.25 "Cormorant Garamond",Georgia,serif;padding:18px 0;border-top:1px solid var(--line)}
+.qs li:last-child{border-bottom:1px solid var(--line)}
+.root{display:block;width:100%;height:auto;max-height:440px;color:var(--gold)}
+.root text{font:italic 600 22px "Cormorant Garamond",Georgia,serif;fill:var(--ink)}
+.care{background:var(--sand);border-radius:14px;padding:14px 18px;color:var(--soft);font-size:15px}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="health">
+  <div class="wrap hgrid">
+    <div>
+      <p class="tag">Health and wellness</p>
+      <h2>Wellness that starts <em>at the root</em></h2>
+      <p style="margin-top:18px;color:var(--soft)">Most health advice sounds the same, and it rarely reaches the heart. We bring over 35 years of healthcare experience together with prayer, and ask the deeper questions:</p>
+      <ul class="qs">
+        <li>What is God saying about your medical condition and diagnosis?</li>
+        <li>What is the root cause of that condition?</li>
+      </ul>
+      <p>As it is written: “Every plant that my heavenly Father has not planted will be pulled up by the roots.” <span style="color:var(--soft)">Matthew 15:13 (NIV)</span></p>
+      <p class="care">Prayer and coaching walk alongside your medical care, never in place of it. Please keep seeing your doctor and taking any prescribed treatment.</p>
+    </div>
+    <svg class="root" viewBox="0 0 420 440" fill="none" stroke="currentColor" stroke-linecap="round" role="img" aria-label="A plant drawn in fine line with its roots visible below the soil">
+      <path d="M20 220 H400" stroke-width="1.2" opacity=".6"/>
+      <g stroke-width="1.6"><path d="M210 220 C210 270 200 310 210 400"/><path d="M210 260 C180 280 140 290 110 340"/><path d="M210 270 C240 290 290 300 320 350"/><path d="M200 310 C170 330 160 360 150 410"/><path d="M212 320 C240 340 250 370 262 416"/></g>
+      <circle cx="210" cy="400" r="14" stroke-dasharray="4 5" stroke-width="1.4"/>
+      <g stroke="var(--sage)" stroke-width="1.8"><path d="M210 220 V118"/><path d="M210 160 C170 150 150 120 150 88 C185 93 205 118 210 160 Z"/><path d="M210 140 C250 130 272 100 274 66 C238 70 214 100 210 140 Z"/></g>
+      <circle cx="210" cy="108" r="11" stroke-width="1.6"/>
+      <text x="292" y="132" stroke="none">what we see</text>
+      <text x="236" y="406" stroke="none">the root</text>
+    </svg>
+  </div>
+</section>
+
+<style>
+.word{background:var(--esp);color:#f1e9de;text-align:center}
+.word h2{color:#fbf5ec}
+.word .sub{color:#cdbfae;max-width:34em;margin:14px auto 34px}
+.vcard{max-width:760px;margin:0 auto 28px;min-height:190px;display:grid;place-items:center;border:1px solid rgba(216,173,98,.4);border-radius:24px;padding:clamp(26px,4vw,46px);transition:opacity .35s}
+.vcard.out{opacity:0}
+.vcard blockquote{margin:0;font:italic 500 clamp(26px,3vw,36px)/1.3 "Cormorant Garamond",Georgia,serif;color:#fbf5ec}
+.vcard cite{display:block;margin-top:14px;font:500 14px "DM Sans",sans-serif;font-style:normal;color:#d8ad62}
+.word .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.word .btn.line{color:#f1e9de;border-color:rgba(241,233,222,.3)}
+.word .cp{font-size:14px;min-height:22px;margin:12px 0 0;color:#cdbfae}
+</style>
+<section class="band word" id="word">
+  <div class="wrap">
+    <p class="tag" style="color:#d8ad62">A word for today</p>
+    <h2>Draw from <em style="color:#d8ad62">the well</em></h2>
+    <p class="sub">Take a moment to receive a scripture of encouragement. Read it slowly, pray it aloud, and keep it close today.</p>
+    <div class="vcard" id="vcard"><blockquote id="vq"></blockquote></div>
+    <div class="row"><button class="btn" id="draw" type="button">Another verse</button><button class="btn line" id="copy" type="button">Copy verse</button></div>
+    <p class="cp" id="cp" role="status"></p>
+  </div>
+</section>
+
+<style>
+.agrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:24px}
+.stat b{display:block;font:600 clamp(48px,5vw,62px)/1 "Cormorant Garamond",serif;color:var(--gold)}
+.stat span{font-size:14.5px;color:var(--soft)}
+.about .first{font:500 clamp(22px,2.2vw,26px)/1.45 "Cormorant Garamond",Georgia,serif}
+.about p{color:var(--soft)}
+.about .first{color:var(--ink)}
+.sig{font:italic 600 40px/1 "Cormorant Garamond",serif;color:var(--gold);margin-top:10px}
+.sig small{display:block;font:500 14px "DM Sans",sans-serif;font-style:normal;color:var(--soft);margin-top:6px}
+@media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about" style="background:var(--sand)">
+  <div class="wrap agrid">
+    <div>
+      <p class="tag">About</p>
+      <h2>A faith-centred ministry with <em>a healer’s heart</em></h2>
+      <div class="stats">
+        <div class="stat"><b>28</b><span>years walking with Jesus</span></div>
+        <div class="stat"><b>35+</b><span>years in the medical field</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="first">As a faith-centred ministry, we are rooted in a personal encounter with our Lord and Saviour, Jesus Christ, 28 years ago.</p>
+      <p>Since then, we have served in various ministry roles, including telephone and face-to-face counselling, inner healing, and prayer ministry for the sick and troubled.</p>
+      <p>Today, we are committed to creating a compassionate space where you can be heard, supported, and guided in faith. We walk alongside individuals as we trust God together and invite Him into the circumstances of their lives.</p>
+      <p>Alongside our ministry, we bring over 35 years of experience in the medical field across the public and private healthcare sectors, including the business side of the industry.</p>
+      <p>Our heart is to serve, encourage, and walk alongside others as they pursue healing, renewed hope, and a deeper relationship with God.</p>
+      <div class="sig">Beth<small>Inner healing, Prayer, Health and Wellness Coach</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.steps li{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:30px 26px}
+.steps .n{font:italic 600 44px/1 "Cormorant Garamond",serif;color:var(--gold);display:block;margin-bottom:14px}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--soft);margin:0;font-size:15.5px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="journey">
+  <div class="wrap">
+    <div class="center">
+      <p class="tag">How it works</p>
+      <h2>Your journey <em>to freedom</em></h2>
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Reach out</h3><p>Book a session or send a prayer request. Share as much or as little as you feel ready to.</p></li>
+      <li><span class="n">2</span><h3>Meet in private</h3><p>A confidential one-on-one session online. We listen, pray, and ask God to reveal the root.</p></li>
+      <li><span class="n">3</span><h3>Walk in freedom</h3><p>Leave with scripture, prayer points and practical next steps, with ongoing support as you grow.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.book{background:var(--sand)}
+.bgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:500;font-size:14.5px}
+input,select,textarea{font:16px "DM Sans",sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form .btn{justify-self:start}
+.ok{display:none;background:var(--sand);border-radius:12px;padding:14px 16px;font-size:15px}
+.ok.show{display:block}
+.contact{list-style:none;padding:0;margin:24px 0}
+.contact li{padding:14px 0;border-top:1px solid var(--line)}
+.contact b{display:block;font-size:13.5px;color:var(--soft);font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:14px;color:var(--gold)}
+@media(max-width:860px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band book" id="book">
+  <div class="wrap bgrid">
+    <div>
+      <p class="tag">Get in touch</p>
+      <h2>Come <em>as you are</em></h2>
+      <p style="margin-top:16px;color:var(--soft)">Book an appointment for a confidential session, ask for prayer, or share what God has done in your life. Your privacy is our priority.</p>
+      <ul class="contact">
+        <li><b>WhatsApp</b><span style="white-space:nowrap">071 555 0123</span></li>
+        <li><b>Email</b>hello@brimmingwells.co.za</li>
+        <li><b>Find Beth on social media</b>
+          <div class="tags"><span>#KingdomCoach</span><span>#PrayerCoach</span><span>#HolySpiritLedCoach</span><span>#ChristianCoach</span></div>
+        </li>
+      </ul>
+      <p class="note">Sample contact details, to be replaced before going live.</p>
+    </div>
+    <form id="f" name="booking" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="booking">
+      <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+      <div class="two">
+        <label for="nm">Your name<input id="nm" name="name" required autocomplete="name"></label>
+        <label for="ph">WhatsApp or email<input id="ph" name="contact" required></label>
+      </div>
+      <label for="tp">How can we help?<select id="tp" name="topic"><option>Inner healing session</option><option>Trauma ministry session</option><option>Trauma bonds and soul ties</option><option>Rising after a fall</option><option>Spiritual gates and deliverance prayer</option><option>Health and wellness coaching</option><option>Prayer request</option><option>Share a testimony</option></select></label>
+      <label for="ms">Your message<textarea id="ms" name="message" placeholder="Share what is on your heart"></textarea></label>
+      <button class="btn" type="submit">Send message ↗</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--esp);color:#cdbfae;padding:48px max(5vw,16px)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+footer .brand{color:#fbf5ec}
+footer .brand svg{color:#d8ad62}
+footer p{margin:6px 0 0;font-size:14.5px}
+footer .cup{font:italic 500 30px/1.1 "Cormorant Garamond",serif;color:#d8ad62;text-align:right}
+@media(max-width:600px){footer .wrap{grid-template-columns:minmax(0,1fr)}footer .cup{text-align:left}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M16 3c4 6 7 9 7 14a7 7 0 0 1-14 0c0-5 3-8 7-14z"/><path d="M3 28c4-2 8 2 13 0s9 2 13 0"/></svg>Brimming Wells</a><p>Inner healing · Prayer · Health and wellness coaching</p><p>© <span id="yr"></span> Brimming Wells</p></div>
+    <div class="cup">“My cup runs over.”<p style="font:500 13.5px 'DM Sans',sans-serif;color:#cdbfae">Psalm 23:5 (WEB)</p></div>
+  </div>
+</footer>
+
+<script>
+{
+  const I={
+    heal:'<path d="M24 41s-15-9-15-20a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 11-15 20-15 20z"/><path d="M18 23h12M24 17v12"/>',
+    chain:'<rect x="5" y="18" width="18" height="12" rx="6" transform="rotate(-30 14 24)"/><rect x="25" y="18" width="18" height="12" rx="6" transform="rotate(-30 34 24)"/>',
+    bond:'<path d="M24 41s-15-9-15-20a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 11-15 20-15 20z"/><path d="M24 17l-4 8 6 4-3 7"/>',
+    rise:'<path d="M6 34h36M12 34a12 12 0 0 1 24 0"/><path d="M24 10v6M10 18l4 4M38 18l-4 4"/>',
+    gate:'<path d="M24 6c6 8 12 12 12 21a12 12 0 0 1-24 0c0-6 4-9 6-13 1 4 3 6 6 6 0-5-2-9 0-14z"/>',
+    health:'<path d="M24 40V18M24 26c-8 0-12-5-12-12 8 0 12 5 12 12zM24 21c7 0 11-4 11-11-7 0-11 4-11 11z"/>'
+  };
+  const svg=k=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+  const A=[
+    {k:'heal',t:'Inner healing',topic:'Inner healing session',s:'Bring the wounds of the past to Jesus, and let Him heal the places words haven’t reached.',d:'Together we invite Jesus into the memories and places that still ache, so His peace can settle where pain used to live.',v:'He heals the broken in heart, and binds up their wounds.',r:'Psalm 147:3'},
+    {k:'chain',t:'Trauma and childhood trauma',topic:'Trauma ministry session',s:'Gently revisit early hurts with prayer, so they no longer shape who you are today.',d:'At your own pace, and always with prayer, we bring those early experiences to God so they lose their hold on your present.',v:'To give them a garland for ashes, the oil of joy for mourning.',r:'Isaiah 61:3'},
+    {k:'bond',t:'Trauma bonds',topic:'Trauma bonds and soul ties',s:'Break free from unhealthy ties and relationships that keep pulling you back.',d:'We pray through the ties that keep you stuck, so your heart can be free to belong to God and to the healthy relationships He gives.',v:'Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.',r:'Galatians 5:1'},
+    {k:'rise',t:'Rise and fall',topic:'Rising after a fall',s:'Find your footing again after failure, loss, or a season that knocked you down.',d:'A fall is not the end of your story. We walk with you as you get back up, rebuild, and move forward with hope.',v:'When I fall, I will arise.',r:'Micah 7:8'},
+    {k:'gate',t:'Spiritual gates',topic:'Spiritual gates and deliverance prayer',s:'Close the doors that trauma and old patterns have opened to the enemy.',d:'Through prayer we identify the doors that have been left open and close them, so what God has entrusted to you stays protected.',v:'Don’t give place to the devil.',r:'Ephesians 4:27'},
+    {k:'health',t:'Health and wellness',topic:'Health and wellness coaching',s:'Care for body, soul and spirit together, asking what God is saying about your health.',d:'We look beyond symptoms to the root, praying and coaching alongside the care you receive from your doctor.',v:'Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.',r:'3 John 1:2'}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const tp=document.getElementById('tp');
+
+  document.getElementById('areas').innerHTML=A.slice(0,5).map(a=>`<li><a href="#healing">${svg(a.k)}${a.t}</a></li>`).join('');
+  document.getElementById('cards').innerHTML=A.map((a,i)=>`<article class="hc">${svg(a.k)}<h3>${a.t}</h3><p>${a.s}</p><details><summary>How we walk with you</summary><p>${a.d}</p><p class="v">“${a.v}”<cite>${a.r} (WEB)</cite></p><a class="go" href="#book" data-t="${i}">Book a session about this ↗</a></details></article>`).join('');
+  tp.innerHTML=A.map(a=>`<option>${esc(a.topic)}</option>`).join('')+'<option>Prayer request</option><option>Share a testimony</option>';
+  document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)tp.value=A[+b.dataset.t].topic});
+
+  const V=[
+    ['Whoever drinks of the water that I will give him will never thirst again; the water that I will give him will become in him a well of water springing up to eternal life.','John 4:14'],
+    ['Come to me, all you who labour and are heavily burdened, and I will give you rest.','Matthew 11:28'],
+    ['Weeping may stay for the night, but joy comes in the morning.','Psalm 30:5'],
+    ['Behold, I will do a new thing. It springs out now. Don’t you know it?','Isaiah 43:19'],
+    ['The Lord is near to those who have a broken heart, and saves those who have a crushed spirit.','Psalm 34:18'],
+    ['If therefore the Son makes you free, you will be free indeed.','John 8:36'],
+    ['If anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.','2 Corinthians 5:17'],
+    ['You shall be like a watered garden, and like a spring of water whose waters don’t fail.','Isaiah 58:11'],
+    ['I will restore to you the years that the swarming locust has eaten.','Joel 2:25'],
+    ['Don’t be afraid, for I am with you. Don’t be dismayed, for I am your God.','Isaiah 41:10'],
+    ['“For I know the thoughts that I think toward you,” says the Lord, “thoughts of peace, and not of evil, to give you hope and a future.”','Jeremiah 29:11'],
+    ['You anoint my head with oil. My cup runs over.','Psalm 23:5']
+  ];
+  const vq=document.getElementById('vq'),vc=document.getElementById('vcard'),cp=document.getElementById('cp');
+  let cur=new Date().getDate()%V.length;
+  const show=()=>{const [t,r]=V[cur];const q=t.startsWith('“')?t:`“${t}”`;vq.innerHTML=`${q}<cite>${r} (WEB)</cite>`};
+  show();
+  document.getElementById('draw').addEventListener('click',()=>{let n;do{n=Math.floor(Math.random()*V.length)}while(n===cur);cur=n;cp.textContent='';vc.classList.add('out');setTimeout(()=>{show();vc.classList.remove('out')},300)});
+  document.getElementById('copy').addEventListener('click',()=>{const [t,r]=V[cur];navigator.clipboard?.writeText(`${t} ${r} (WEB)`).then(()=>cp.textContent='Copied. Share it with someone who needs it today.',()=>cp.textContent='Copying isn’t available here. Select the verse to copy it.')});
+
+  let l='';[-60,-35,-12,10,32,58,-48,46,0].forEach((a,i)=>{l+=`<use href="#leaf" transform="rotate(${a}) translate(0 ${i>5?-20:-6}) scale(${i>5?.8:1})" fill="${i%2?'#8fa89c':'#6f8a7c'}"/>`});
+  document.getElementById('leaves').innerHTML=l;
+
+  const nav=document.querySelector('.nav'),mb=document.getElementById('menu');
+  const setNav=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')};
+  mb.addEventListener('click',()=>setNav(!nav.classList.contains('open')));
+  document.getElementById('links').addEventListener('click',e=>{if(e.target.closest('a'))setNav(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  const f=document.getElementById('f'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{
+    const n=document.getElementById('nm').value.trim(),c=document.getElementById('ph').value.trim();
+    if(!n||!c){e.preventDefault();ok.classList.add('show');ok.textContent='Please add your name and a way to reach you.'}
+  });
+}
+</script>
+</body>
+</html>
